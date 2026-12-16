@@ -1,18 +1,51 @@
+body {
+    line-height: 1.7;
+}
+
+.name {
+    font-weight: 600;
+    letter-spacing: -0.035em;
+}
+
+.name p {
+    margin-bottom: 0;
+}
+
+.menulink {
+    font-family: "Lora", Georgia, serif;
+    font-weight: 500;
+}
+
+.in-text,
+.tag {
+    font-weight: 600;
+}
+
+.header {
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+.papertitle {
+    font-weight: 600;
+}
+
 .instilogo {
     height: 50px;
     filter: grayscale(20%);
 }
 
-a:hover {
-    /* font-weight: 400; */
+a:hover,
+a:focus-visible {
     text-decoration: none;
     transition-duration: 0.3s;
     transition-timing-function: linear;
-    /* color: #444; */
+    color: #2f5044 !important;
 }
 
 
 .noter {
+    color: #68716d;
     font-size: 9pt;
 }
 
@@ -34,11 +67,7 @@ a:hover {
 }
 
 .paper {
-    border-left: 1px solid #ddd;
-}
-
-.menulink:hover {
-    color: #111;
+    border-left: 1px solid #d7dfd9;
 }
 
 .profilepic {
