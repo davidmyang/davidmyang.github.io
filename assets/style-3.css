@@ -84,6 +84,14 @@ a:focus-visible {
     }
 }
 
+@media (min-width: 901px) {
+    .allstuffp,
+    .allstuff,
+    .allstuff > [class*="col-"] {
+        padding-top: 1.5rem !important;
+    }
+}
+
 @media only screen and (max-width: 900px) {
     .allstuff {
         padding-top: 0px !important;
